@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "nadeshiko",
+	"version": "${version}",
+	"name": "Nadeshiko",
+	"description": "Small plugin system that surely follows all security standards",
+	"authors": [
+		"MiniVoxel"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/nadeshiko/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "net.mini.nadeshiko.Nadeshiko",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"nadeshiko.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
